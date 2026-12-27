@@ -1,3 +1,29 @@
+## v5.9.7 - 2026-12-27
+
+- APK universal (disarankan): [`Omset-WarMad-v5.9.7-universal-release.apk`](releases/v5.9.7.md)
+- APK arm64: [`Omset-WarMad-v5.9.7-arm64-release.apk`](releases/v5.9.7.md)
+
+## v5.9.7
+
+- Memperbaiki kontras badge status Akses Karyawan di mode gelap (teks memakai warna `onPrimary`/`onError` tema, bukan putih).
+- Memperbaiki kartu "Mode karyawan" di Pengaturan agar latar/teks mengikuti tema gelap.
+- Merapikan teks info siklus/tabungan dan angka selisih di Cek Stok memakai token kontras tema.
+- Merapikan ikon status Premium/update serta banner tanggal sudah ada, siklus otomatis, dan avatar tanggal agar konsisten di tema terang maupun gelap.
+
+Tidak ada perubahan data, sinkronisasi, atau migrasi.
+
+---
+
+**APK (pilih salah satu):**
+- Universal (disarankan, semua perangkat Android): `Omset-WarMad-v5.9.7-universal-release.apk`
+  - SHA-256: `5c74f2ae5831156b362c1543b51b44e956436ed7ce4ccb9f3a4e1278116eeee4`
+- ARM64 saja (ukuran lebih kecil, HP arm64 modern): `Omset-WarMad-v5.9.7-arm64-release.apk`
+  - SHA-256: `f58f3e04f124a721d47af8ef5f829f550ae30f8d3cf0b90f0ab82dcf956948bb`
+
+Sertifikat penandatangan SHA-256: `9C:94:A7:4A:2E:73:A1:B0:C9:F2:33:02:75:83:76:B0:4B:99:0B:DC:6B:74:DF:91:84:E2:FC:AE:86:7C:2D:47`
+
+Aplikasi tetap bisa dipakai tanpa sinkron; sinkron dan Cek Stok memerlukan kode akses.
+
 ## v5.9.6 - 2026-12-27
 
 - APK universal (disarankan): [`Omset-WarMad-v5.9.6-universal-release.apk`](releases/v5.9.6.md)
