@@ -1,3 +1,27 @@
+## v5.9.8 - 2026-12-29
+
+- APK universal (disarankan): [`Omset-WarMad-v5.9.8-universal-release.apk`](releases/v5.9.8.md)
+- APK arm64: [`Omset-WarMad-v5.9.8-arm64-release.apk`](releases/v5.9.8.md)
+
+## v5.9.8
+
+- Merapikan chip status "Sudah/Belum disetor" agar konsisten dengan badge tema lain (terang/gelap).
+- Ikon toko di layar aktivasi kini mengikuti warna tema agar tetap kontras di mode gelap.
+
+Tidak ada perubahan data, sinkronisasi, atau migrasi.
+
+---
+
+**APK (pilih salah satu):**
+- Universal (disarankan, semua perangkat Android): `Omset-WarMad-v5.9.8-universal-release.apk`
+  - SHA-256: `188793f88c66c9c29de26ca15767cbfbbbaca4ff2344525955c5d3a379ced3cc`
+- ARM64 saja (ukuran lebih kecil, HP arm64 modern): `Omset-WarMad-v5.9.8-arm64-release.apk`
+  - SHA-256: `1d3268482a3783024b3eb84c6623950c54b905555643b9b015881bdb3572bb02`
+
+Sertifikat penandatangan SHA-256: `9C:94:A7:4A:2E:73:A1:B0:C9:F2:33:02:75:83:76:B0:4B:99:0B:DC:6B:74:DF:91:84:E2:FC:AE:86:7C:2D:47`
+
+Aplikasi tetap bisa dipakai tanpa sinkron; sinkron dan Cek Stok memerlukan kode akses.
+
 ## v5.9.7 - 2026-12-27
 
 - APK universal (disarankan): [`Omset-WarMad-v5.9.7-universal-release.apk`](releases/v5.9.7.md)
