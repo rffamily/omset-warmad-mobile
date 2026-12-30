@@ -1,3 +1,28 @@
+## v5.9.9 - 2026-12-30
+
+- APK universal (disarankan): [`Omset-WarMad-v5.9.9-universal-release.apk`](releases/v5.9.9.md)
+- APK arm64: [`Omset-WarMad-v5.9.9-arm64-release.apk`](releases/v5.9.9.md)
+
+## v5.9.9
+
+- Dashboard dan Cek Stok memakai palet warna peran yang lebih berani: hijau, biru, amber, merah, dan ungu dalam lima pasang latar/teks lembut untuk terang dan gelap, lengkap dengan ikon pada kartu metrik. Warna menandai peran data (omset, tabungan, selisih, tunai, pendapatan karyawan), bukan dekorasi.
+- Status sudah/belum disetor, belum tersinkron, kunci siklus, pengingat siklus otomatis, dan grafik memakai token warna yang sama agar konsisten dengan web; semua pasangan teks/latar lolos WCAG AA dan diuji otomatis.
+- Navigasi bawah, AppBar, dan layar kunci tetap seperti sebelumnya.
+
+Tidak ada perubahan data, sinkronisasi, atau migrasi.
+
+---
+
+**APK (pilih salah satu):**
+- Universal (disarankan, semua perangkat Android): `Omset-WarMad-v5.9.9-universal-release.apk`
+  - SHA-256: `1ba5cfd26cdf86526c134a5ac65abf403a1d3f07ab5b9c9d1caefc938a658790`
+- ARM64 saja (ukuran lebih kecil, HP arm64 modern): `Omset-WarMad-v5.9.9-arm64-release.apk`
+  - SHA-256: `5f4181ef86e75ee719330dea2fbd114aaf75257937000662ac4d5526b3cacb79`
+
+Sertifikat penandatangan SHA-256: `9C:94:A7:4A:2E:73:A1:B0:C9:F2:33:02:75:83:76:B0:4B:99:0B:DC:6B:74:DF:91:84:E2:FC:AE:86:7C:2D:47`
+
+Aplikasi tetap bisa dipakai tanpa sinkron; sinkron dan Cek Stok memerlukan kode akses.
+
 ## v5.9.8 - 2026-12-29
 
 - APK universal (disarankan): [`Omset-WarMad-v5.9.8-universal-release.apk`](releases/v5.9.8.md)
